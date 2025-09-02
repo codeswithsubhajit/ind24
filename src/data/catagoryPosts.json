@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "category": "Travel",
+    "title": "From catwalk to campaigns, modeling news revealed Vibrant",
+    "desc": "Quisque eget ex rutrum, consequat odio in, tempor purus.",
+    "date": "23 Mar, 2025",
+    "img": "https://demoprojects.co.in/ind24/v1/assets/img/blog/blog_6_1.jpg"
+  },
+  {
+    "id": 2,
+    "category": "Politics",
+    "title": "Breaking politics news and insights across the globe",
+    "desc": "Stay up to date with latest political insights and decisions.",
+    "date": "10 Mar, 2025",
+    "img": "https://demoprojects.co.in/ind24/v1/assets/img/blog/blog_6_3.jpg"
+  },
+  {
+    "id": 3,
+    "category": "Fitness",
+    "title": "Top 10 fitness routines to follow this summer",
+    "desc": "Healthy routines and workout tips for a better lifestyle.",
+    "date": "08 Mar, 2025",
+    "img": "https://demoprojects.co.in/ind24/v1/assets/img/blog/blog_6_5.jpg"
+  },
+  {
+    "id": 4,
+    "category": "Fashion",
+    "title": "Latest fashion trends dominating 2025",
+    "desc": "See what’s hot in the fashion world this season.",
+    "date": "05 Mar, 2025",
+    "img": "https://demoprojects.co.in/ind24/v1/assets/img/blog/blog_6_5.jpg"
+  },
+  {
+    "id": 5,
+    "category": "Travel",
+    "title": "News revealed Vibrant From catwalk to campaigns, modeling ",
+    "desc": "Quisque eget ex rutrum, consequat odio in, tempor purus.",
+    "date": "23 Mar, 2025",
+    "img": "https://demoprojects.co.in/ind24/v1/assets/img/blog/blog_6_4.jpg"
+  },
+  {
+    "id": 6,
+    "category": "Travel",
+    "title": "Discovering hidden gems around the globe",
+    "desc": "Explore offbeat destinations that are trending in 2025.",
+    "date": "12 Apr, 2025",
+    "img": "https://demoprojects.co.in/ind24/v1/assets/img/blog/blog_6_4.jpg"
+  },
+  {
+    "id": 7,
+    "category": "Travel",
+    "title": "Top 5 budget-friendly travel hacks for explorers",
+    "desc": "Save money while traveling without compromising experience.",
+    "date": "20 Apr, 2025",
+    "img": "https://demoprojects.co.in/ind24/v1/assets/img/blog/blog_6_4.jpg"
+  },
+  {
+    "id": 8,
+    "category": "Politics",
+    "title": "Elections 2025: What the numbers really mean",
+    "desc": "A detailed analysis of upcoming election scenarios.",
+    "date": "15 Mar, 2025",
+    "img": "https://demoprojects.co.in/ind24/v1/assets/img/blog/blog_6_3.jpg"
+  },
+  {
+    "id": 9,
+    "category": "Politics",
+    "title": "Policy shifts that will shape the next decade",
+    "desc": "Experts share predictions about global politics in 2030.",
+    "date": "28 Mar, 2025",
+    "img": "https://demoprojects.co.in/ind24/v1/assets/img/blog/blog_6_3.jpg"
+  },
+  {
+    "id": 10,
+    "category": "Fitness",
+    "title": "Home workouts that actually work",
+    "desc": "No equipment needed — simple exercises to stay fit indoors.",
+    "date": "18 Mar, 2025",
+    "img": "https://demoprojects.co.in/ind24/v1/assets/img/blog/blog_6_5.jpg"
+  },
+  {
+    "id": 11,
+    "category": "Fitness",
+    "title": "The science behind muscle recovery",
+    "desc": "Why rest days are as important as workouts.",
+    "date": "25 Mar, 2025",
+    "img": "https://demoprojects.co.in/ind24/v1/assets/img/blog/blog_6_5.jpg"
+  },
+  {
+    "id": 12,
+    "category": "Fitness",
+    "title": "Superfoods to boost your fitness results",
+    "desc": "Nutrition tips for energy, strength, and endurance.",
+    "date": "30 Mar, 2025",
+    "img": "https://demoprojects.co.in/ind24/v1/assets/img/blog/blog_6_5.jpg"
+  },
+  {
+    "id": 13,
+    "category": "Fashion",
+    "title": "Sustainable fashion on the rise",
+    "desc": "Eco-friendly brands taking over the fashion industry.",
+    "date": "14 Apr, 2025",
+    "img": "https://demoprojects.co.in/ind24/v1/assets/img/blog/blog_6_2.jpg"
+  },
+  {
+    "id": 14,
+    "category": "Fashion",
+    "title": "Streetwear meets luxury in 2025",
+    "desc": "How urban culture is redefining global fashion trends.",
+    "date": "21 Apr, 2025",
+    "img": "https://demoprojects.co.in/ind24/v1/assets/img/blog/blog_6_2.jpg"
+  },
+  {
+    "id": 15,
+    "category": "Fashion",
+    "title": "The comeback of vintage fashion",
+    "desc": "Why retro styles are making waves again.",
+    "date": "02 May, 2025",
+    "img": "https://demoprojects.co.in/ind24/v1/assets/img/blog/blog_6_2.jpg"
+  }
+]

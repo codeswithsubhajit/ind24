@@ -1,0 +1,30 @@
+[
+  {
+    "id": 101,
+    "category": "Travel",
+    "title": "Technology trends to watch",
+    "date": "20 Mar, 2025",
+    "img": "https://demoprojects.co.in/ind24/v1/assets/img/blog/blog_3_2.jpg"
+  },
+  {
+    "id": 102,
+    "category": "Politics",
+    "title": "World economy updates this week",
+    "date": "18 Mar, 2025",
+    "img": "https://demoprojects.co.in/ind24/v1/assets/img/blog/blog_3_1.jpg"
+  },
+  {
+    "id": 103,
+    "category": "Fitness",
+    "title": "Sports highlights you missed",
+    "date": "16 Mar, 2025",
+    "img": "https://demoprojects.co.in/ind24/v1/assets/img/blog/blog_3_4.jpg"
+  },
+  {
+    "id": 104,
+    "category": "Fashion",
+    "title": "Celebrity fashion styles in spotlight",
+    "date": "14 Mar, 2025",
+    "img": "https://demoprojects.co.in/ind24/v1/assets/img/blog/blog_3_3.jpg"
+  }
+]

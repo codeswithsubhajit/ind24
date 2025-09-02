@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "title": "Stock markets hit record highs",
+    "url": "#",
+    "category": "Finance",
+    "author": "Tnews",
+    "date": "28 Aug, 2025"
+  },
+  {
+    "id": 2,
+    "title": "New climate agreement signed",
+    "url": "#",
+    "category": "Environment",
+    "author": "Tnews",
+    "date": "27 Aug, 2025"
+  },
+  {
+    "id": 3,
+    "title": "IND24 Exclusive Coverage on Tech Trends",
+    "url": "#",
+    "category": "Technology",
+    "author": "Tnews",
+    "date": "26 Aug, 2025"
+  },
+  {
+    "id": 4,
+    "title": "Global sports events update",
+    "url": "#",
+    "category": "Sports",
+    "author": "Tnews",
+    "date": "25 Aug, 2025"
+  },
+  {
+    "id": 5,
+    "title": "New discoveries in space exploration",
+    "url": "#",
+    "category": "Science",
+    "author": "Tnews",
+    "date": "24 Aug, 2025"
+  }
+]

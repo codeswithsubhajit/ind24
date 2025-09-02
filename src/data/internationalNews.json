@@ -1,0 +1,34 @@
+[
+  {
+    "img": "https://demoprojects.co.in/ind24/v1/assets/img/blog/blog_1_8.jpg",
+    "category": "Technology",
+    "categoryColor": "#007BFF",
+    "title": "Game on! Stay ahead with Sports updates",
+    "author": "Tnews",
+    "date": "19 Mar, 2025"
+  },
+  {
+    "img": "https://demoprojects.co.in/ind24/v1/assets/img/blog/blog_1_8.jpg",
+    "category": "Electric",
+    "categoryColor": "#FF9500",
+    "title": "Electrify your world, embrace Sustainable energy.",
+    "author": "Tnews",
+    "date": "10 Mar, 2025"
+  },
+  {
+    "img": "https://demoprojects.co.in/ind24/v1/assets/img/blog/blog_1_8.jpg",
+    "category": "Game",
+    "categoryColor": "#00D084",
+    "title": "Level up your world, embrace Gaming passion",
+    "author": "Tnews",
+    "date": "17 Mar, 2025"
+  },
+  {
+    "img": "https://demoprojects.co.in/ind24/v1/assets/img/blog/blog_1_8.jpg",
+    "category": "Robotic",
+    "categoryColor": "#4E4BD0",
+    "title": "Robotic precision, shaping a World of possibilities.",
+    "author": "Tnews",
+    "date": "10 Mar, 2025"
+  }
+]
